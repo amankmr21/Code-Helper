@@ -57,6 +57,3 @@ Save output to a file:
 ```bash
 python main.py --file path/to/snippet.py --output report.md
 ```
-
-## Resume Bullet
-Developed an AI-powered code assistant using Groq API to analyze, debug, and optimize code through structured prompts.
